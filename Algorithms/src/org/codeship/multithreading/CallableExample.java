@@ -18,7 +18,7 @@ public class CallableExample {
         CallableMessage task = new CallableMessage();
         for (int i = 0; i < 1000; i++) {
             Future<String> submit = executorService.submit(task);
-            System.out.println(Thread.currentThread().getName() + " - " + submit.get());
+            System.out.println(Thread.currentThread().getName() + " :- " + submit.get());
         }
     }
 }
