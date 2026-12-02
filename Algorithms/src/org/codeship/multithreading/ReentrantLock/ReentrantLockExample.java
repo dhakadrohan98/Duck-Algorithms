@@ -1,17 +1,20 @@
-package org.codeship.multithreading.diff.type.lock;
+package org.codeship.multithreading.ReentrantLock;
 
-public class ClassLevelLockImpl {
+import java.util.concurrent.locks.ReentrantLock;
+
+public class ReentrantLockExample {
 
     public static void main(String[] args) {
-        //Class level lock on doSomeTask() method
+        ReentrantLock reentrantLock = new ReentrantLock();
+
         SharedResource resource1 = new SharedResource();
         Thread th1 = new Thread(() -> {
-            resource1.doSomeTask();
+            resource1.producer(reentrantLock);
         });
 
         SharedResource resource2 = new SharedResource();
         Thread th2 = new Thread(() -> {
-            resource2.doSomeTask();
+            resource2.producer(reentrantLock);
         });
 
         th1.start();
