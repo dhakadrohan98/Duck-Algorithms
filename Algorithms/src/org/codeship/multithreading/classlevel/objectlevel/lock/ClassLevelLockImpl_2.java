@@ -1,4 +1,4 @@
-package org.codeship.multithreading.diff.type.lock;
+package org.codeship.multithreading.classlevel.objectlevel.lock;
 
 public class ClassLevelLockImpl_2 {
 
