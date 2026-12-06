@@ -6,13 +6,13 @@ public class AwaitSignalExample_ProducerConsumerProblem {
         SharedResource resource = new SharedResource();
 
         Thread th1 = new Thread(() -> {
-            for(int i = 0; i < 2; i++) {
+            for(int i = 0; i < 3; i++) {
                 resource.produce();
             }
         });
 
         Thread th2 = new Thread(() -> {
-            for(int i = 0; i < 2; i++) {
+            for(int i = 0; i < 3; i++) {
                 resource.consume();
             }
         });
